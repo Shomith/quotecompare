@@ -1,0 +1,129 @@
+{
+  "vendor_name": "WoodCraft Interiors",
+  "quote_date": "28 Nov 2026",
+  "source_file": "woodcraft_interiors_quote.pdf",
+  "line_items": [
+    {
+      "description": "Modular kitchen - base cabinets",
+      "item_key": "kitchen_base_cabinets",
+      "material_spec": "BWP ply, acrylic shutters",
+      "quantity": 42,
+      "unit": "sqft",
+      "unit_price": 1850,
+      "amount": 77700
+    },
+    {
+      "description": "Modular kitchen - wall cabinets",
+      "item_key": "kitchen_wall_cabinets",
+      "material_spec": "BWP ply, acrylic shutters",
+      "quantity": 30,
+      "unit": "sqft",
+      "unit_price": 1650,
+      "amount": 49500
+    },
+    {
+      "description": "Quartz countertop 20mm",
+      "item_key": "kitchen_countertop",
+      "material_spec": "Quartz, 20 mm",
+      "quantity": 22,
+      "unit": "rft",
+      "unit_price": 2400,
+      "amount": 52800
+    },
+    {
+      "description": "Kitchen accessories (tandem baskets, cutlery tray, corner carousel)",
+      "item_key": "kitchen_accessories",
+      "material_spec": "Hettich",
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 38000,
+      "amount": 38000
+    },
+    {
+      "description": "Hardware - soft close hinges & channels",
+      "item_key": "kitchen_hardware",
+      "material_spec": "Hettich soft-close",
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 14500,
+      "amount": 14500
+    },
+    {
+      "description": "Master bedroom wardrobe (sliding)",
+      "item_key": "wardrobe",
+      "material_spec": "BWP ply, laminate",
+      "quantity": 56,
+      "unit": "sqft",
+      "unit_price": 1550,
+      "amount": 86800
+    },
+    {
+      "description": "Kids room wardrobe (hinged)",
+      "item_key": "wardrobe",
+      "material_spec": "BWP ply, laminate",
+      "quantity": 42,
+      "unit": "sqft",
+      "unit_price": 1450,
+      "amount": 60900
+    },
+    {
+      "description": "Wardrobe lofts",
+      "item_key": "wardrobe_loft",
+      "material_spec": "BWP ply, laminate",
+      "quantity": 32,
+      "unit": "sqft",
+      "unit_price": 950,
+      "amount": 30400
+    },
+    {
+      "description": "TV unit with back panel",
+      "item_key": "tv_unit",
+      "material_spec": "MDF + veneer panel",
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 42000,
+      "amount": 42000
+    },
+    {
+      "description": "Gypsum false ceiling with cove",
+      "item_key": "false_ceiling",
+      "material_spec": "Saint-Gobain gypsum",
+      "quantity": 420,
+      "unit": "sqft",
+      "unit_price": 115,
+      "amount": 48300
+    },
+    {
+      "description": "Installation & site supervision",
+      "item_key": "installation",
+      "material_spec": null,
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 25000,
+      "amount": 25000
+    },
+    {
+      "description": "Transport & handling",
+      "item_key": "transport",
+      "material_spec": null,
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 8000,
+      "amount": 8000
+    }
+  ],
+  "subtotal": 533900,
+  "discount": 15000,
+  "gst_percent": 18,
+  "gst_amount": 93402,
+  "grand_total": 612302,
+  "warranty": "10 years on carcass, 1 year on hardware",
+  "timeline": "45 working days from design sign-off",
+  "payment_terms": "40% advance, 50% before dispatch, 10% on handover",
+  "validity": "15 days",
+  "exclusions": [
+    "Civil work",
+    "Electrical rewiring",
+    "Appliances"
+  ]
+}

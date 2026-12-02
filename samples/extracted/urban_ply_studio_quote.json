@@ -1,0 +1,116 @@
+{
+  "vendor_name": "Urban Ply Studio",
+  "quote_date": "30 Nov 2026",
+  "source_file": "urban_ply_studio_quote.pdf",
+  "line_items": [
+    {
+      "description": "Base cabinets - kitchen",
+      "item_key": "kitchen_base_cabinets",
+      "material_spec": "BWP ply, acrylic",
+      "quantity": 42,
+      "unit": "sqft",
+      "unit_price": 1900,
+      "amount": 79800
+    },
+    {
+      "description": "Overhead cabinets - kitchen",
+      "item_key": "kitchen_wall_cabinets",
+      "material_spec": "BWP ply, acrylic",
+      "quantity": 30,
+      "unit": "sqft",
+      "unit_price": 1700,
+      "amount": 51000
+    },
+    {
+      "description": "Countertop",
+      "item_key": "kitchen_countertop",
+      "material_spec": "Quartz 20 mm, imported",
+      "quantity": 22,
+      "unit": "rft",
+      "unit_price": 3900,
+      "amount": 85800
+    },
+    {
+      "description": "Kitchen accessories package",
+      "item_key": "kitchen_accessories",
+      "material_spec": "Blum",
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 41000,
+      "amount": 41000
+    },
+    {
+      "description": "Kitchen hardware",
+      "item_key": "kitchen_hardware",
+      "material_spec": "Blum soft-close",
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 16000,
+      "amount": 16000
+    },
+    {
+      "description": "Wardrobes (2 nos, hinged)",
+      "item_key": "wardrobe",
+      "material_spec": "MR ply, laminate",
+      "quantity": 98,
+      "unit": "sqft",
+      "unit_price": 980,
+      "amount": 96040
+    },
+    {
+      "description": "Loft units above wardrobes",
+      "item_key": "wardrobe_loft",
+      "material_spec": "MR ply, laminate",
+      "quantity": 32,
+      "unit": "sqft",
+      "unit_price": 900,
+      "amount": 31800
+    },
+    {
+      "description": "TV wall unit",
+      "item_key": "tv_unit",
+      "material_spec": "MDF + fluted panel",
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 45000,
+      "amount": 45000
+    },
+    {
+      "description": "False ceiling",
+      "item_key": "false_ceiling",
+      "material_spec": "Gypsum",
+      "quantity": 420,
+      "unit": "sqft",
+      "unit_price": 120,
+      "amount": 50400
+    },
+    {
+      "description": "Fitting & installation",
+      "item_key": "installation",
+      "material_spec": null,
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 22000,
+      "amount": 22000
+    },
+    {
+      "description": "Delivery",
+      "item_key": "transport",
+      "material_spec": null,
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 6000,
+      "amount": 6000
+    }
+  ],
+  "subtotal": 524840,
+  "discount": 10000,
+  "gst_percent": 18,
+  "gst_amount": 92671,
+  "grand_total": 607511,
+  "warranty": null,
+  "timeline": "50 days",
+  "payment_terms": "60% advance, 40% on completion",
+  "validity": "7 days",
+  "exclusions": []
+}

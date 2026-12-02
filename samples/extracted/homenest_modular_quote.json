@@ -1,0 +1,92 @@
+{
+  "vendor_name": "HomeNest Modular",
+  "quote_date": "29 Nov 2026",
+  "source_file": "homenest_modular_quote.pdf",
+  "line_items": [
+    {
+      "description": "Kitchen lower units",
+      "item_key": "kitchen_base_cabinets",
+      "material_spec": "BWP ply, acrylic",
+      "quantity": 42,
+      "unit": "sqft",
+      "unit_price": 1850,
+      "amount": 77700
+    },
+    {
+      "description": "Kitchen upper units",
+      "item_key": "kitchen_wall_cabinets",
+      "material_spec": "BWP ply, acrylic",
+      "quantity": 30,
+      "unit": "sqft",
+      "unit_price": 1600,
+      "amount": 48000
+    },
+    {
+      "description": "Countertop - quartz",
+      "item_key": "kitchen_countertop",
+      "material_spec": "Quartz 20 mm",
+      "quantity": 22,
+      "unit": "rft",
+      "unit_price": 2300,
+      "amount": 50600
+    },
+    {
+      "description": "Hinges, channels, handles",
+      "item_key": "kitchen_hardware",
+      "material_spec": "Ebco soft-close",
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 11000,
+      "amount": 11000
+    },
+    {
+      "description": "Wardrobe - master bedroom",
+      "item_key": "wardrobe",
+      "material_spec": "BWP ply, laminate",
+      "quantity": 56,
+      "unit": "sqft",
+      "unit_price": 1560,
+      "amount": 87360
+    },
+    {
+      "description": "Wardrobe - kids bedroom",
+      "item_key": "wardrobe",
+      "material_spec": "BWP ply, laminate",
+      "quantity": 42,
+      "unit": "sqft",
+      "unit_price": 1480,
+      "amount": 62160
+    },
+    {
+      "description": "Living room TV console",
+      "item_key": "tv_unit",
+      "material_spec": "MDF, laminate",
+      "quantity": 1,
+      "unit": "lumpsum",
+      "unit_price": 38500,
+      "amount": 38500
+    },
+    {
+      "description": "False ceiling (gypsum) incl. cove",
+      "item_key": "false_ceiling",
+      "material_spec": "Gyproc",
+      "quantity": 420,
+      "unit": "sqft",
+      "unit_price": 118,
+      "amount": 49560
+    }
+  ],
+  "subtotal": 424880,
+  "discount": null,
+  "gst_percent": 18,
+  "gst_amount": 76478,
+  "grand_total": 501358,
+  "warranty": "5 years on modular units",
+  "timeline": "40 days",
+  "payment_terms": "50% advance, 50% on delivery",
+  "validity": "30 days",
+  "exclusions": [
+    "Installation charged extra at actuals",
+    "Transport extra"
+  ]
+}
